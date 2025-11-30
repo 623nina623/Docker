@@ -1,0 +1,9 @@
+version: "3.9"  # version of docker-compose
+
+services:
+  web:  # name of service
+    container_name: docker-exercise  # the container will name this way
+    build: .  # use the Dockerfile from the current folder
+    ports:
+      - "8080:80"  # map port 8080 on my host to port 80 in the container
+

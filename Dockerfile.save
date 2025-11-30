@@ -1,0 +1,7 @@
+#  ایمیج
+FROM nginx:alpine
+
+COPY public /usr/share/nginx/html
+
+# پورت 8080 
+EXPOSE 80
